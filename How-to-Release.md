@@ -31,3 +31,5 @@ If not, bump up the lance version to the latest release first.
        - If upgrading lance, make sure to include changes made there too
 - Wait until the [NPM Publish](https://github.com/lancedb/lancedb/actions/workflows/npm-publish.yml) workflow finishes.
 - Wait until the [Cargo Publish](https://github.com/lancedb/lancedb/actions/workflows/cargo-publish.yml) workflow finishes
+
+## Make an announcement in our Discord channel about the latest release
