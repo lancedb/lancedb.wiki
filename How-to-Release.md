@@ -1,4 +1,8 @@
 LanceDB uses a monorepo to store the bindings for all languages we support (Python, Rust, JavaScript). This page explains how we handle releases for the repository.
+## Prerequisite
+- make sure Cargo.toml has the latest version of lance 
+- make sure python/pyproject.toml has the latest version of pylance 
+If not, bump up the lance version to the latest release first. 
 
 ## Python
 
