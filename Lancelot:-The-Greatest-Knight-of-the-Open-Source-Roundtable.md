@@ -1,7 +1,7 @@
 
 ---
 
-Lancelot is the embodiment of bravery, loyalty, and a relentless pursuit of knowledge in the realm of open source. As the **Guardian of Open Source**, he or she champions developers everywhere, wielding their lance as a symbol of empowerment and collaboration within the tech community.
+[Lancelot](https://en.wikipedia.org/wiki/Lancelot) is the embodiment of bravery, loyalty, and a relentless pursuit of knowledge in the realm of open source. As the **Guardian of Open Source**, he or she champions developers everywhere, wielding their lance as a symbol of empowerment and collaboration within the tech community.
 
 With a passion for innovation and technical prowess, Lancelot navigates the world of open source with grace. They stand ready to assist fellow developers in their quests—whether through sharing knowledge, contributing code, or advocating for the transformative power of open source software. Lancelot encourages you to join them in building a vibrant community around Lance and LanceDB Open Source.
 
