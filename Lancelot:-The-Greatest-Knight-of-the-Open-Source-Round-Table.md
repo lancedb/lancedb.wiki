@@ -6,7 +6,7 @@
 With a passion for innovation and technical prowess, Lancelot navigates the world of open source with grace. They stand ready to assist fellow developers in their quests—whether through sharing knowledge, contributing code, or advocating for the transformative power of open source software. Lancelot encourages you to join them in building a vibrant community around Lance and LanceDB Open Source.
 
 ***
-## Join the Lancelot Roundtable: Champion Open Source Innovation
+## Join the Lancelot Round Table: Champion Open Source Innovation
 
 
 ### Step 1: Enter the Realm of Contribution
