@@ -16,7 +16,7 @@ With a passion for innovation and technical prowess, Lancelot navigates the worl
 - **Organizers of Knowledge**: Host enlightening tech discussions or special interest groups to share your insights and empower others on their journeys.
 - **Beta Testers of the Future**: Become our bug-hunting hero by testing new features in Lance and LanceDB, shaping the future with your keen eye!
 - **Bards of Content**: Share your personal Lance and LanceDB journey through blogs, tutorials, or demos that inspire others to get started.
-- **Heralds of Social Media**: Spread the word about Lance and LanceDB across your favorite platforms. Let our voice be heard by all. Let the knight's battle cry echoing through the land! 
+- **Heralds of Social Media**: Spread the word about Lance and LanceDB across your favorite platforms. Let our voice be heard by all. Let the knight's battle cry echo through the land! 
 
 ### Step 2: Take Up Your Lance of Advocacy
 
