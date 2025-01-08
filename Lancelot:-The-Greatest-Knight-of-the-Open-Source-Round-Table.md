@@ -70,4 +70,22 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 9 |  Kursat Aktas  | [kursataktas](https://github.com/kursataktas) | Anteon |
 | 10 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey |
 
+## Hall of Heroes
 
+|    |    |    |    |
+| ----- | ----- | ----- | ----- |
+|[@chenkovsky](https://github.com/chenkovsky)|[@yanghua](https://github.com/yanghua) |[@SaintBacchus](https://github.com/SaintBacchus) |[@connellPortrait](https://github.com/connellPortrait)
+|[@takaebato](https://github.com/takaebato) |[@HoKim98](https://github.com/HoKim98)| [@Jay-ju](https://github.com/Jay-ju) |[@imotai](https://github.com/imotai) 
+|[@renato2099](https://github.com/renato2099) | [@niyue](https://github.com/niyue) |[@FuPeiJiang](https://github.com/FuPeiJiang) |[@MaxPowerWasTaken](https://github.com/MaxPowerWasTaken) 
+|[@emmanuel-ferdman](https://github.com/emmanuel-ferdman) |[@fzowl](https://github.com/fzowl) | [@fzliu](https://github.com/fzliu) | [@umuthopeyildirim](https://github.com/umuthopeyildirim)
+|[@stevensu1977](https://github.com/stevensu1977) |[@gagan-bhullar-tech](https://github.com/gagan-bhullar-tech) |[@kursataktas](https://github.com/kursataktas) |[@erikml-db](https://github.com/erikml-db) 
+|[@alexwilcoxson-rel](https://github.com/alexwilcoxson-rel) |[@o-alexandrov](https://github.com/o-alexandrov) |[@do-me](https://github.com/do-me) |[@rithikJha](https://github.com/rithikJha) 
+|[@jameswu1991](https://github.com/jameswu1991) |[@akashsara](https://github.com/akashsara)| [@sayandipdutta](https://github.com/sayandipdutta) |[@rjrobben](https://github.com/rjrobben) 
+|[@PrashantDixit0](https://github.com/PrashantDixit0) |[@ankitvij-db](https://github.com/ankitvij-db) |  [@jiachengdb](https://github.com/jiachengdb) | [@dentiny](https://github.com/dentiny) 
+|[@tonyf](https://github.com/tonyf)  |[@mattbasta](https://github.com/mattbasta) | [@bllchmbrs](https://github.com/bllchmbrs)| [@antoniomdk](https://github.com/antoniomdk) 
+|[@ousiax](https://github.com/ousiax)  |[@rahuljo](https://github.com/rahuljo) | [@philz](https://github.com/philz) |[@rithikJha](https://github.com/rithikJha) 
+|[@h0rv](https://github.com/h0rv)  | [@dsgibbons](https://github.com/dsgibbons) |[@maxburke](https://github.com/maxburke)|[@broccoliSpicy](https://github.com/broccoliSpicy) 
+|[@BitPhinix](https://github.com/BitPhinix)   | [@inn-0](https://github.com/inn-0) |[@MagnusS0](https://github.com/MagnusS0)| [@nuvic](https://github.com/nuvic) 
+|[@JoanFM](https://github.com/JoanFM) | [@thomasjpfan](https://github.com/thomasjpfan) |[@sidharthrajaram](https://github.com/sidharthrajaram) |[@forrestmckee](https://github.com/forrestmckee) 
+| [@NickDarvey](https://github.com/NickDarvey) | [@heiher](https://github.com/heiher)  |[@joshua-auchincloss](https://github.com/joshua-auchincloss)  |[@josca42](https://github.com/josca42)  
+|[@beinan](https://github.com/beinan)  |[@harsha-mangena](https://github.com/harsha-mangena)   |[@paulwalsh-sonrai](https://github.com/paulwalsh-sonrai)  ||[@paulrinaldi](https://github.com/paulrinaldi)|[@gsilvestrin](https://github.com/gsilvestrin) |[@wilhelmjung](https://github.com/wilhelmjung)
