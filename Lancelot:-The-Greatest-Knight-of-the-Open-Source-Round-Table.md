@@ -23,7 +23,7 @@ With a passion for innovation and technical prowess, Lancelot navigates the worl
 - **Champions of the Stage**: Are you prepared to take the field? Present Lance/LanceDB at meetups or conferences and share your knowledge with the realm. Remember, every great knight needs a great story to tell!
 - **Storytellers of Innovation**: Weave compelling tales through in-depth articles, guides, or case studies that explore the magic of Lance and LanceDB’s features and real-world applications. Every tale deserves an epic plot twist!
 - **Guardians of Code**: Protect the integrity of our codebase by reviewing PRs and guiding fellow contributors through challenges. 
-- **Allies of Core Maintainers**: Collaborate closely with our core maintainers, supporting their efforts to enhance and sustain the Lance community. Together, we shall build a fortress of innovation!
+- **Allies of Core Maintainers**: Collaborate closely with our core maintainers, supporting their efforts to enhance and sustain the Lance community. Together, we shall create a lake of innovation!
 
 ### Step 3: Become a Legendary Lancelot
 
