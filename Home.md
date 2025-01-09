@@ -65,10 +65,14 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 4 |  Giuseppe Battista | [giusedroid](https://github.com/giusedroid) | AWS |
 | 5 |  Kevin Shaffer-Morrison  | [kevinshaffermorrison](https://github.com/kevinshaffermorrison) | AWS |
 | 6 |  Jiacheng Yang | [jiachengdb](https://github.com/jiachengdb) | Databricks |
-| 7 |  Akela Drissner-Schmid  | [akelad](https://github.com/akelad) | dltHub | | 8 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
-| 8 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
-| 9 |  Kursat Aktas  | [kursataktas](https://github.com/kursataktas) | Anteon |
-| 10 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey |
+| 7 |  Akela Drissner-Schmid  | [akelad](https://github.com/akelad) | dltHub | 
+| 8 |  Chongchen Chen | [chenkovsky](https://github.com/chenkovsky) | Miracle Plus |
+| 9 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
+| 10 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
+| 11 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey |
+| 12 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Mintplex Labs |
+| 13 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
+| 14 |  Kursat Aktas  | [kursataktas](https://github.com/kursataktas) | Anteon |
 
 ## Hall of Heroes
 
