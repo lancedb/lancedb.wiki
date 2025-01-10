@@ -71,9 +71,9 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 10 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
 | 11 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | Runway |
 | 12 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey |
-| 13 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Mintplex Labs |
-| 14 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
-| 15 |  Kursat Aktas  | [kursataktas](https://github.com/kursataktas) | Anteon |
+| 13 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | Rerun |
+| 14 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Mintplex Labs |
+| 15 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
 
 ## Hall of Heroes
 
