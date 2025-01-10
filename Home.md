@@ -60,8 +60,8 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | #   |      Name      |  Github Profile | Affiliation |
 |----------|:-------------:|------:|-----------------------------:|
 | 1 |  Prashant Rao | [pprao87](https://github.com/prrao87) | Kùzu |
-| 2 |  Rong Rong | [walterddr](https://github.com/walterddr) | Character AI |
-| 3 |  Noah Shpak | [noahshpak](https://github.com/noahshpak) | Character AI |
+| 2 |  Rong Rong | [walterddr](https://github.com/walterddr) | Character.AI |
+| 3 |  Noah Shpak | [noahshpak](https://github.com/noahshpak) | Character.AI |
 | 4 |  Giuseppe Battista | [giusedroid](https://github.com/giusedroid) | AWS |
 | 5 |  Kevin Shaffer-Morrison  | [kevinshaffermorrison](https://github.com/kevinshaffermorrison) | AWS |
 | 6 |  Jiacheng Yang | [jiachengdb](https://github.com/jiachengdb) | Databricks |
@@ -70,10 +70,10 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 9 |  Chongchen Chen | [chenkovsky](https://github.com/chenkovsky) | Miracle Plus |
 | 10 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
 | 11 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
-| 12 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | Runway |
-| 13 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey |
-| 14 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | Rerun |
-| 15 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Mintplex Labs |
+| 12 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | RunwayML |
+| 13 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey.AI |
+| 14 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | rerun.io |
+| 15 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Anything LLM |
 | 16 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
 
 ## Hall of Heroes
