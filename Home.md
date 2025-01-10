@@ -72,7 +72,7 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 11 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
 | 12 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | RunwayML |
 | 13 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey.AI |
-| 14 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | rerun.io |
+| 14 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | Rerun.io |
 | 15 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Anything LLM |
 | 16 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
 
