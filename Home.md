@@ -67,7 +67,7 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 6 |  Jiacheng Yang | [jiachengdb](https://github.com/jiachengdb) | Databricks |
 | 7 |  Ankit Vij | [ankitvij-db](https://github.com/ankitvij-db) | Databricks |
 | 8 |  Akela Drissner-Schmid  | [akelad](https://github.com/akelad) | dltHub | 
-| 9 |  Chongchen Chen | [chenkovsky](https://github.com/chenkovsky) | Miracle Plus |
+| 9 |  Chongchen Chen | [chenkovsky](https://github.com/chenkovsky) | MiraclePlus |
 | 10 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
 | 11 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
 | 12 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | Rerun.io |
