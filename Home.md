@@ -59,7 +59,7 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 ## Lancelot Round Table
 | #   |      Name      |  Github Profile | Affiliation |
 |----------|:-------------:|------:|-----------------------------:|
-| 1 |  Prashant Rao | [pprao87](https://github.com/prrao87) | Kùzu |
+| 1 |  Prashanth Rao | [prrao87](https://github.com/prrao87) | Kùzu |
 | 2 |  Rong Rong | [walterddr](https://github.com/walterddr) | Character.AI |
 | 3 |  Noah Shpak | [noahshpak](https://github.com/noahshpak) | Character.AI |
 | 4 |  Giuseppe Battista | [giusedroid](https://github.com/giusedroid) | AWS |
