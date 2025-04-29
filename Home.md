@@ -75,6 +75,9 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 14 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | RunwayML |
 | 15 |  Timothy Carambat  | [timothycarambat](https://github.com/timothycarambat) | Anything LLM |
 | 16 |  Ty Dunn  | [TyDunn](https://github.com/tydunn) | Continue |
+| 17 |  Pablo Delgado  | [pablete](https://github.com/pablete) | Netflix |
+| 18 |  Sangwu Lee  | [RE-N-Y](https://github.com/RE-N-Y) | Krea.AI |
+| 19 |  Nat Roth  | [nrothGIT](https://github.com/nrothGit) | Character.AI |
 
 ## Hall of Heroes
 
