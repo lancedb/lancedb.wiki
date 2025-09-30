@@ -69,7 +69,7 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 8 |  Akela Drissner-Schmid  | [akelad](https://github.com/akelad) | dltHub | 
 | 9 |  Chongchen Chen | [chenkovsky](https://github.com/chenkovsky) | MiraclePlus |
 | 10 |  Vino Yang | [yanghua](https://github.com/yanghua) | Bytedance |
-| 11 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Bytedance |
+| 11 |  Zhaowei Huang  | [SaintBacchus](https://github.com/SaintBacchus) | Alibaba |
 | 12 |  Jeremy Leibs  | [jleibs](https://github.com/jleibs) | Rerun.io |
 | 13 |  Aman Kishore  | [AmanKishore](https://github.com/AmanKishore) | Harvey.AI |
 | 14 |  Matt Basta  | [mattbasta](https://github.com/mattbasta) | RunwayML |
