@@ -78,6 +78,12 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | 17 |  Pablo Delgado  | [pablete](https://github.com/pablete) | Netflix |
 | 18 |  Sangwu Lee  | [RE-N-Y](https://github.com/RE-N-Y) | Krea.AI |
 | 19 |  Nat Roth  | [nrothGIT](https://github.com/nrothGit) | Character.AI |
+| 20 |  Enwei Jiao  | [jiaoew1991](https://github.com/jiaoew1991) | Luma AI |
+| 21 |  Haocheng Liu  | [HaochengLIU](https://github.com/HaochengLIU) | Seven Research |
+| 22 |  Ethan Rosenthal | [EthanRosenthal](https://github.com/EthanRosenthal) | Runway |
+| 23 |  Bryan Keller  | [bryanck](https://github.com/bryanck) | Netflix |
+
+
 
 ## Hall of Heroes
 
