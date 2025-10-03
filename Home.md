@@ -111,4 +111,15 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@samuelcolvin](https://github.com/samuelcolvin)|[@msu-reevo](https://github.com/msu-reevo)|[@alex766](https://github.com/alex766)|[@TD-Sky](https://github.com/TD-Sky)|
 |[@timsaucer](https://github.com/timsaucer)|[@triandco](https://github.com/triandco)|[@HubertY](https://github.com/HubertY)|[@luohao](https://github.com/luohao)|
 |[@pmeier](https://github.com/pmeier)|[@PhorstenkampFuzzy](https://github.com/PhorstenkampFuzzy)|[@aaazzam](https://github.com/aaazzam)|[@guspan-tanadi](https://github.com/guspan-tanadi)|
-|[@enoonan](https://github.com/enoonan)|
+|[@enoonan](https://github.com/enoonan)|[@majin1102](https://github.com/majin1102)|[@wayneli-vt](https://github.com/wayneli-vt)|[@wojiaodoubao](https://github.com/wojiaodoubao)|
+|[@chenghao-guo](https://github.com/chenghao-guo)|[@huyuanfeng2018](https://github.com/huyuanfeng2018)|[@ColdL](https://github.com/ColdL)|[@xloya](https://github.com/xloya)|
+|[@jtuglu1](https://github.com/jtuglu1)|[@steFaiz](https://github.com/steFaiz)|[@morales-t-netflix](https://github.com/morales-t-netflix)|[@felix-schultz](https://github.com/felix-schultz)|
+|[@HaochengLIU](https://github.com/HaochengLIU)|[@jaystarshot](https://github.com/jaystarshot)|[@lorinlee](https://github.com/lorinlee)|[@manhld0206](https://github.com/manhld0206)|
+|[@naaa760](https://github.com/naaa760)|[@vlovich](https://github.com/vlovich)|[@pimdh](https://github.com/pimdh)|[@adi-ray](https://github.com/adi-ray)|
+|[@ddupg](https://github.com/ddupg)|[@LeoReeYang](https://github.com/LeoReeYang)|[@Sbargaoui](https://github.com/Sbargaoui)|[@lalitx17](https://github.com/lalitx17)|
+|[@allenanswerzq](https://github.com/allenanswerzq)|[@bjurkovski](https://github.com/bjurkovski)|[@TaoKevinKK](https://github.com/TaoKevinKK)|[@KazuhitoT](https://github.com/KazuhitoT)|
+|[@kilavvy](https://github.com/kilavvy)|[@b4l](https://github.com/b4l)|[@Dig-Doug](https://github.com/Dig-Doug)|[@tristanz](https://github.com/tristanz)|
+|[@aniaan](https://github.com/aniaan)|[@yihong0618](https://github.com/yihong0618)|[@Kilerd](https://github.com/Kilerd)|[@CyrusAttoun](https://github.com/CyrusAttoun)|
+|[@wengh](https://github.com/wengh)|[@frankliee](https://github.com/frankliee)|[@leaves12138](https://github.com/leaves12138)|[@upczsh](https://github.com/upczsh)|
+|[@omahs](https://github.com/omahs)|[@xaptronic](https://github.com/xaptronic)|[@acoliver](https://github.com/acoliver)|[@satya-nutella](https://github.com/satya-nutella)|
+|[@leopardracer](https://github.com/leopardracer)|
