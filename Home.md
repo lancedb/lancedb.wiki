@@ -122,4 +122,6 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@aniaan](https://github.com/aniaan)|[@yihong0618](https://github.com/yihong0618)|[@Kilerd](https://github.com/Kilerd)|[@CyrusAttoun](https://github.com/CyrusAttoun)|
 |[@wengh](https://github.com/wengh)|[@frankliee](https://github.com/frankliee)|[@leaves12138](https://github.com/leaves12138)|[@upczsh](https://github.com/upczsh)|
 |[@omahs](https://github.com/omahs)|[@xaptronic](https://github.com/xaptronic)|[@acoliver](https://github.com/acoliver)|[@satya-nutella](https://github.com/satya-nutella)|
-|[@leopardracer](https://github.com/leopardracer)|
+|[@leopardracer](https://github.com/leopardracer)|[@chunshao90](https://github.com/chunshao90)|[@yingjianwu98](https://github.com/yingjianwu98)|[@niebayes](https://github.com/niebayes)|[@zhangyue19921010](https://github.com/zhangyue19921010)|
+|[@valkum](https://github.com/valkum)|[@edrogers](https://github.com/edrogers)|[@tlamarre91](https://github.com/tlamarre91)|
+
