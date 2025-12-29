@@ -127,4 +127,5 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@fangyinc](https://github.com/fangyinc)|[@shiyajuan123](https://github.com/shiyajuan123)|[@Pmathsun](https://github.com/Pmathsun)| [@ztorchan](https://github.com/ztorchan)|
 |[@fMeow](https://github.com/fMeow)|[@rongou](https://github.com/rongou)|[@camilesing](https://github.com/camilesing)|[@YinZheng-Sun](https://github.com/YinZheng-Sun)|
 |[@XuQianJin-Stars](https://github.com/XuQianJin-Stars)|[@hushengquan](https://github.com/hushengquan)|[@jonded94](https://github.com/jonded94)|[@hfutatzhanghb](https://github.com/hfutatzhanghb)|
-
+|[@AndreaBozzo](https://github.com/AndreaBozzo)|[@yuqi1129](https://github.com/yuqi1129)|[@fangbo](https://github.com/fangbo)|[@tomsanbear](https://github.com/tomsanbear)|
+|[@kaori-seasons](https://github.com/kaori-seasons)|[@maninc](https://github.com/maninc)|[@wayneadams](https://github.com/wayneadams)|
