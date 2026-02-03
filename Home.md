@@ -129,4 +129,6 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@XuQianJin-Stars](https://github.com/XuQianJin-Stars)|[@hushengquan](https://github.com/hushengquan)|[@jonded94](https://github.com/jonded94)|[@hfutatzhanghb](https://github.com/hfutatzhanghb)|
 |[@AndreaBozzo](https://github.com/AndreaBozzo)|[@yuqi1129](https://github.com/yuqi1129)|[@fangbo](https://github.com/fangbo)|[@tomsanbear](https://github.com/tomsanbear)|
 |[@kaori-seasons](https://github.com/kaori-seasons)|[@maninc](https://github.com/maninc)|[@wayneadams](https://github.com/wayneadams)|[@Angryrou](https://github.com/Angryrou)|
-|[@Kkartik14](https://github.com/Kkartik14)|[@YouthLab](https://github.com/YouthLab) |[@philipp-horstenkamp](https://github.com/philipp-horstenkamp)|
+|[@Kkartik14](https://github.com/Kkartik14)|[@YouthLab](https://github.com/YouthLab) |[@philipp-horstenkamp](https://github.com/philipp-horstenkamp)|[@amanharshx](https://github.com/amanharshx)|
+|[@Mesut-Doner](https://github.com/Mesut-Doner)|[@ex172000](https://github.com/ex172000)|[@dcfocus](https://github.com/dcfocus)|[@ChunxuTang](https://github.com/ChunxuTang)|
+|[@jja725](https://github.com/jja725)|[@fatelei](https://github.com/fatelei)| |
