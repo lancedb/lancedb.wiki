@@ -131,4 +131,7 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@kaori-seasons](https://github.com/kaori-seasons)|[@maninc](https://github.com/maninc)|[@wayneadams](https://github.com/wayneadams)|[@Angryrou](https://github.com/Angryrou)|
 |[@Kkartik14](https://github.com/Kkartik14)|[@YouthLab](https://github.com/YouthLab) |[@philipp-horstenkamp](https://github.com/philipp-horstenkamp)|[@amanharshx](https://github.com/amanharshx)|
 |[@Mesut-Doner](https://github.com/Mesut-Doner)|[@ex172000](https://github.com/ex172000)|[@dcfocus](https://github.com/dcfocus)|[@ChunxuTang](https://github.com/ChunxuTang)|
-|[@jja725](https://github.com/jja725)|[@fatelei](https://github.com/fatelei)| |
+|[@jja725](https://github.com/jja725)|[@fatelei](https://github.com/fatelei)| [@omair445](https://github.com/omair445) | [@veeceey](https://github.com/veeceey) |
+|[@ChinmayGowda71](https://github.com/ChinmayGowda71)|[@dask-58](https://github.com/dask-58)  | [@Abhisheklearn12](https://github.com/Abhisheklearn12) | [@Ra5hidIslam](https://github.com/Ra5hidIslam) |
+| [@VedantMadane](https://github.com/VedantMadane) |[@kysshsy](https://github.com/kysshsy) | [@lichuang](https://github.com/lichuang) | [@hh23485](https://github.com/hh23485)  |
+|[@touch-of-grey](https://github.com/touch-of-grey)  |[@mikewhb](https://github.com/mikewhb)|
