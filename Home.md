@@ -134,4 +134,12 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 |[@jja725](https://github.com/jja725)|[@fatelei](https://github.com/fatelei)| [@omair445](https://github.com/omair445) | [@veeceey](https://github.com/veeceey) |
 |[@ChinmayGowda71](https://github.com/ChinmayGowda71)|[@dask-58](https://github.com/dask-58)  | [@Abhisheklearn12](https://github.com/Abhisheklearn12) | [@Ra5hidIslam](https://github.com/Ra5hidIslam) |
 | [@VedantMadane](https://github.com/VedantMadane) |[@kysshsy](https://github.com/kysshsy) | [@lichuang](https://github.com/lichuang) | [@hh23485](https://github.com/hh23485)  |
-|[@touch-of-grey](https://github.com/touch-of-grey)  |[@mikewhb](https://github.com/mikewhb)|
+|[@touch-of-grey](https://github.com/touch-of-grey)  |[@mikewhb](https://github.com/mikewhb)| [@lennylxx](https://github.com/lennylxx) | [@majiayu000](https://github.com/majiayu000) |
+[@myandpr](https://github.com/myandpr) | [@marca116](https://github.com/marca116) | [@mrncstt](https://github.com/mrncstt) | [@Zelys-DFKH](https://github.com/Zelys-DFKH)
+[@BillionClaw](https://github.com/BillionClaw) | [@octo-patch](https://github.com/octo-patch) | [@sinianlouye](https://github.com/sinianlouye) | [@HemantSudarshan](https://github.com/HemantSudarshan)
+[@ndpvt-web](https://github.com/ndpvt-web) | [@burlacio](https://github.com/burlacio) | [@dardourimohamed](https://github.com/dardourimohamed) | [@cheungxi](https://github.com/cheungxi)
+| [@cijiugechu](https://github.com/cijiugechu) | [@erandagan](https://github.com/erandagan) | [@acking-you](https://github.com/acking-you) | [@Gallardot](https://github.com/Gallardot)
+| [@wombatu-kun](https://github.com/wombatu-kun) | [@FarmerChillax](https://github.com/FarmerChillax) | [@shepmaster](https://github.com/shepmaster) | [ivscheianu](https://github.com/ivscheianu) |
+| [@apoc](https://github.com/apoc) | [@rahil-c](https://github.com/rahil-c) | [@durch](https://github.com/durch) | [@LuciferYang](https://github.com/LuciferYang)
+| [@dik654](https://github.com/dik654) | [@chyyran](https://github.com/chyyran) | [@aheev](https://github.com/aheev) | [@leiyuou](https://github.com/leiyuou)
+| [@jiaoew1991](https://github.com/jiaoew1991) | [@a-sane](https://github.com/a-sane) |
