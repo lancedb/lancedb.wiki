@@ -142,4 +142,13 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | [@wombatu-kun](https://github.com/wombatu-kun) | [@FarmerChillax](https://github.com/FarmerChillax) | [@shepmaster](https://github.com/shepmaster) | [ivscheianu](https://github.com/ivscheianu) |
 | [@apoc](https://github.com/apoc) | [@rahil-c](https://github.com/rahil-c) | [@durch](https://github.com/durch) | [@LuciferYang](https://github.com/LuciferYang)
 | [@dik654](https://github.com/dik654) | [@chyyran](https://github.com/chyyran) | [@aheev](https://github.com/aheev) | [@leiyuou](https://github.com/leiyuou)
-| [@jiaoew1991](https://github.com/jiaoew1991) | [@a-sane](https://github.com/a-sane) |
+| [@jiaoew1991](https://github.com/jiaoew1991) | [@a-sane](https://github.com/a-sane) | [@adaworldapi](https://github.com/adaworldapi) |[@atakanyenel](https://github.com/atakanyenel) |
+|[@butnaruandrei](https://github.com/butnaruandrei)| [@danielmao1](https://github.com/danielmao1) | [@dhruvgarg111](https://github.com/dhruvgarg111) | [@emilk](https://github.com/emilk) |
+| [@fightboxing](https://github.com/fightboxing) | [@gezi-lzq](https://github.com/gezi-lzq) | [@huahuay](https://github.com/huahuay) | [@its-tanay](https://github.com/its-tanay) | 
+| [@jerryjch](https://github.com/jerryjch) | [@justsml](https://github.com/justsml) | [@kaan-simbe](https://github.com/kaan-simbe) | [@lakshjain7](https://github.com/lakshjain7) |
+| [@lilei1128](https://github.com/lilei1128) | [@pengw0048](https://github.com/pengw0048) | [@ppei-wang](https://github.com/ppei-wang) | [@pratik0316](https://github.com/pratik0316) |
+| [@puchengy](https://github.com/puchengy) | [@qingfeng-occ](https://github.com/qingfeng-occ) | [@shiwk](https://github.com/shiwk) | [@shmilygkd](https://github.com/shmilygkd) |
+| [@sinianluoye](https://github.com/sinianluoye) | [@snigenigmatic](https://github.com/snigenigmatic) | [@summaryzb](https://github.com/summaryzb) | [@tobocop2](https://github.com/tobocop2)
+| [@xiaguanglei](https://github.com/xiaguanglei) | [@xodn348](https://github.com/xodn348) | [@xuzha](https://github.com/xuzha) | [@xuzifu666](https://github.com/xuzifu666) | 
+| [@yangmeilly](https://github.com/yangmeilly) | [@yangshangqing95](https://github.com/yangshangqing95) | [@ysbf](https://github.com/ysbf) | [@yxd-ym](https://github.com/yxd-ym) |
+| [@zehiko](https://github.com/zehiko) | [@zhangyue19921010](https://github.com/zhangyue19921010) |
