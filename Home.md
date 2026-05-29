@@ -151,4 +151,11 @@ Ready to wield your lance and embark on this epic quest? Open an issue on our Gi
 | [@sinianluoye](https://github.com/sinianluoye) | [@snigenigmatic](https://github.com/snigenigmatic) | [@summaryzb](https://github.com/summaryzb) | [@tobocop2](https://github.com/tobocop2)
 | [@xiaguanglei](https://github.com/xiaguanglei) | [@xodn348](https://github.com/xodn348) | [@xuzha](https://github.com/xuzha) | [@xuzifu666](https://github.com/xuzifu666) | 
 | [@yangmeilly](https://github.com/yangmeilly) | [@yangshangqing95](https://github.com/yangshangqing95) | [@ysbf](https://github.com/ysbf) | [@yxd-ym](https://github.com/yxd-ym) |
-| [@zehiko](https://github.com/zehiko) | [@zhangyue19921010](https://github.com/zhangyue19921010) |
+| [@zehiko](https://github.com/zehiko) | [@zhangyue19921010](https://github.com/zhangyue19921010) | [@aayushbaluni](https://github.com/aayushbaluni) | [@ali2arslan](https://github.com/ali2arslan) |
+| [@ar-maan05](https://github.com/ar-maan05) | [@devteamaegis](https://github.com/devteamaegis) | [@geserdugarov](https://github.com/geserdugarov) | [@ghx5t-sol](https://github.com/ghx5t-sol) |
+| [@guillesd](https://github.com/guillesd) | [@guinik](https://github.com/guinik) | [@jiengup](https://github.com/jiengup) | [@johnchak](https://github.com/johnchak) |
+| [@keepromise](https://github.com/keepromise) | [@kushudai](https://github.com/kushudai) | [@lhoestq](https://github.com/lhoestq) | [@martji](https://github.com/martji) |
+| [@n1teshy](https://github.com/n1teshy) |[@omkar-334](https://github.com/omkar-334) |[@plotor](https://github.com/plotor) | [@pragnyanramtha](https://github.com/pragnyanramtha) |
+| [@ragnorc](https://github.com/ragnorc) | [@sezruby](https://github.com/sezruby) | [@shenganzhang](https://github.com/shenganzhang) | [@siddiqueahmad](https://github.com/siddiqueahmad) |
+| [@singhvishalkr](https://github.com/singhvishalkr) | [@vip892766gma](https://github.com/vip892766gma) | [@wangxiaobao1222](https://github.com/wangxiaobao1222) | [@wending-y](https://github.com/wending-y) |
+| [@ytyky](https://github.com/ytyky) | [@yuvalif](https://github.com/yuvalif) | [@zouhuajian](https://github.com/zouhuajian)| 
